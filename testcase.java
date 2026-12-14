@@ -13,6 +13,6 @@ public class TestcaseValidation {
 
     @Test(expected = IllegalArgumentException.class)
     public void validate() {
-        calc.(70,40);
+        calc.validate(70, 40);
     }
 }
