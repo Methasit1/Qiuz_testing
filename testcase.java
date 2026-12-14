@@ -2,7 +2,7 @@ import static org.junit.Assert.*;
 import org.junit.Before;
 import org.junit.Test;
 
-class Testcase {
+public class TestcaseValidation {
 
     private Calculator calc;
 
@@ -12,7 +12,7 @@ class Testcase {
     }
 
     @Test(expected = IllegalArgumentException.class)
-    public void test_to_systolic() {
-        calc.;
+    public void validate() {
+        calc.(70,40);
     }
 }
